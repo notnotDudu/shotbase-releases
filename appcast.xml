@@ -3,6 +3,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.12.2</title>
+            <pubDate>Mon, 07 Dec 2026 03:38:52 +0200</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.12.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/notnotDudu/shotbase-releases/releases/download/v1.12.2/Shotbase-update.zip" length="174840625" type="application/octet-stream" sparkle:edSignature="ivUzhGx/qNV21ZdPXAAdGdhBT2ad9tEv+Im3aP4i+FHTvaCf52wZCu73Ayh/8JFqKxOasKg6UGiKYZTLQhVnCg=="></enclosure>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/notnotDudu/shotbase-releases/releases/download/v1.12.2/Shotbase34-33.delta" sparkle:deltaFrom="33" length="6206502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LQZF4NsN9+XS6BJ9mhIMB8rnQz3uUAIeXQCdK/kO2JXtz70VqD3Ls7NtDf9iDi7Nk8NOdJjnb54h0jFZBlvEAg=="></enclosure>
+                <enclosure url="https://github.com/notnotDudu/shotbase-releases/releases/download/v1.12.2/Shotbase34-32.delta" sparkle:deltaFrom="32" length="8090946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jjEJk/nWBMpF7n/L3/BKcy2E0Ljew1E4cwq7aMGY2FoOkGWs1kGwFaSDCORZQEK9yToksGIyRANfFT6gZk6KAA=="></enclosure>
+                <enclosure url="https://github.com/notnotDudu/shotbase-releases/releases/download/v1.12.2/Shotbase34-31.delta" sparkle:deltaFrom="31" length="17071242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gbsYDc3IwavjlxOs4I/FGh5oB5cwUN0aXFQV4djQ8gfrOUa6pwYgU99DtO3NjKiNIULPYRz232UqsqOEtoQvAA=="></enclosure>
+            </sparkle:deltas>
+        </item>
+    <item>
             <title>1.12.1</title>
             <pubDate>Sat, 05 Dec 2026 19:04:16 +0200</pubDate>
             <sparkle:version>33</sparkle:version>
@@ -317,6 +330,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bEYhVJpIpPIBruF+N9UHI7Ihwy11Rqo9zXvZvC+Z+A+MqAf7NAuwLk6xSsB6K4nXR1kVXOJMQREeqgJRCldTDg==
-length: 39903
+edSignature: N1rf5hD+1weFP10xNRpGYXXs/lLzX5gcch9oVpakK39PKkbZrxyCWv5XltxfdIzU+M6fZEAyefAkg2M+8sY1Cw==
+length: 41867
 -->
